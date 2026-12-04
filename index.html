@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>봉화 초소</title>
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<main>
+<header><h1>봉화 초소</h1><p>순찰병을 막고 북쪽 봉화를 밝히세요.</p></header>
+<canvas id="field" width="440" height="320" aria-label="전술 시험 맵"></canvas>
+<p id="status" role="status"></p>
+<section class="controls" aria-label="조작">
+<div id="pad" role="group" aria-label="방향패드">
+<button data-direction="ArrowUp" aria-label="위">▲</button>
+<button data-direction="ArrowLeft" aria-label="왼쪽">◀</button>
+<button data-direction="ArrowDown" aria-label="아래">▼</button>
+<button data-direction="ArrowRight" aria-label="오른쪽">▶</button>
+</div>
+<div class="actions"><button id="strike">공격</button><button id="save">저장</button><button id="load">불러오기</button><button id="reset">다시 시작</button></div>
+</section>
+<p class="legend">청록색 부대를 조작하세요. 적과 인접했을 때 공격할 수 있습니다.</p>
+</main>
+<script type="module" src="mobile.mjs"></script>
+</body>
+</html>
